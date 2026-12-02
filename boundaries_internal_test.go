@@ -3,6 +3,7 @@ package password
 import (
 	"encoding/base64"
 	"errors"
+	"math"
 	"strings"
 	"testing"
 )
@@ -25,7 +26,12 @@ func TestPolicyExactBoundaries(t *testing.T) {
 		Argon2id:  Argon2idParameters{Version: 19, Time: 1, MemoryKiB: 8, Parallelism: 1, SaltLength: 8, OutputLength: 16},
 		Limits:    Limits{PasswordBytes: 1, Argon2Time: 1, MemoryKiB: 8, Parallelism: 1, SaltBytes: 8, OutputBytes: 16, BcryptCost: 4, Concurrent: 1, Queue: 0},
 	}
-	exact.Limits.EncodedHashBytes = int(argon2idEncodedLength(exact.Argon2id)) //nolint:gosec // Fixed minimum parameters encode far below MaxInt.
+	encodedLength := argon2idEncodedLength(exact.Argon2id)
+	if encodedLength > math.MaxInt32 {
+		t.Fatalf("minimum encoded length = %d", encodedLength)
+	} else {
+		exact.Limits.EncodedHashBytes = int(encodedLength)
+	}
 	if _, err := NewPolicy(exact); err != nil {
 		t.Fatalf("exact minimum limits: %v", err)
 	}
@@ -87,8 +93,8 @@ func TestPolicyExactBoundaries(t *testing.T) {
 func TestRawBase64EncodedLengthMatchesStandardLibrary(t *testing.T) {
 	for length := range 129 {
 		got := rawBase64EncodedLength(uint32(length))
-		want := uint64(base64.RawStdEncoding.EncodedLen(length)) //nolint:gosec // EncodedLen is non-negative for the bounded input.
-		if got != want {
+		want := base64.RawStdEncoding.EncodedLen(length)
+		if want < 0 || got != uint64(want) {
 			t.Fatalf("length %d = %d, want %d", length, got, want)
 		}
 	}
