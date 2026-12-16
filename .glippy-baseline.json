@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "adapters/authentication/authentication.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "da1f6b97e3cf6993bd59c8675ae8b4371e6b914d62c40699cf21cce8c1c371d2",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "admission_internal_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "78d71bd56762c5022f93f7fb494507ad024505498aeb553f5bfc940623fcb259",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "admission_internal_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "c893f8228cd6681367b31fa27f33d94ff915af494a4ecb15d2c7c63214b3025d",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "admission_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "cb803ff4ea93f373e7e4a098e7712826fc0172c051d86557b9d217624d6b2fe1",
+      "count": 2
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "contracts_matrix_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "1213907edb4afc262a94824ff6d7f0ee0afe3f7a96d60ed091b7a08e62421523",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "contracts_matrix_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "bc04be92459758c2bdafd183f149280ae0fdc343f14d2ae57556c461abed6c5b",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "lifecycle_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "471cc12b5a122ba94ae76b9c7e5bd9838e9c831655ba715b686d5d9ca298bbcc",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "passwordauth/passwordauth.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "da1f6b97e3cf6993bd59c8675ae8b4371e6b914d62c40699cf21cce8c1c371d2",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "security_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "23f0de9ebf1df0087cbe42d9871fda245e9530601fdd47783ba93f7000db7b01",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "service.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "3577a9bdde3e17b36e521205bc15c7b39acc9f8c372be00072e1c4933c1da249",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "service.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "435f4d3af90cb6b47c7ba2352842a5885bbdb16be5c42210650219c76341465e",
+      "count": 1
+    }
+  ]
+}
