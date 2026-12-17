@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/faustbrian/go-password/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-password/actions/workflows/ci.yml)
 [![CodeQL](https://img.shields.io/badge/CodeQL-required-blue)](https://github.com/faustbrian/go-password/actions/workflows/ci.yml)
+[![Documentation](https://img.shields.io/badge/docs-structural_checks_in_CI-blue)](docs/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-password/v2.svg)](https://pkg.go.dev/github.com/faustbrian/go-password/v2)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-password?sort=semver)](https://github.com/faustbrian/go-password/releases)
 [![Go](https://img.shields.io/badge/go-1.27.0-00ADD8?logo=go)](https://go.dev/)
