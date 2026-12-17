@@ -19,13 +19,13 @@ nodes. Run `go test -run '^$' -bench '^BenchmarkApproved' -benchmem -benchtime=1
 on the exact CPU architecture and limits used in each
 deployment.
 
-`make -f verification/package.mk kubernetes-bench` supplies the reproducible representative baseline: a
+`verification/check-kubernetes-benchmarks.sh` supplies the reproducible representative baseline: a
 pinned Linux Go image under enforced 2-CPU, 512 MiB, no-swap cgroup limits. Its
 measured results and exact environment are recorded in
 [performance baseline](performance.md). Run it again on the deployment node
 architecture, then load-test inside the actual pod limits before rollout.
 
-`make -f verification/package.mk resource` also runs eight callers under the race detector against two
+The resource-tagged stress test also runs eight callers under the race detector against two
 default-policy admission slots. It asserts that expensive work reaches both
 slots but never exceeds their combined 128 MiB Argon2 memory budget.
 

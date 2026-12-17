@@ -26,7 +26,7 @@ container-constrained measurements described in
 
 ## Representative Kubernetes budget
 
-`make -f verification/package.mk kubernetes-bench` runs the same approved benchmarks in pinned Go Linux
+`verification/check-kubernetes-benchmarks.sh` runs the same approved benchmarks in pinned Go Linux
 with cgroup limits of 2 CPUs, 512 MiB memory, no swap, and `GOMAXPROCS=2`. The
 gate verifies the cgroup files before running. On 2026-07-17, Docker 29.6.1 on
 Apple M4 Max produced this `linux/arm64` one-shot baseline:
