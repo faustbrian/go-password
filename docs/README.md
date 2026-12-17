@@ -39,7 +39,3 @@
 
 - [Contribution guide](../CONTRIBUTING.md)
 - [Release history](../CHANGELOG.md)
-
-## Additional guides and reference
-
-- [Source documentation audit](source-documentation-audit.md)
